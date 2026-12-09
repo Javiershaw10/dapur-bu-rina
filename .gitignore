@@ -1,0 +1,17 @@
+# Rahasia (API key) — jangan pernah di-commit
+.env
+.env.local
+.env.*.local
+
+# Folder lokal Vercel CLI
+.vercel
+
+# Dependensi & log
+node_modules
+*.log
+
+# File sistem/editor
+.DS_Store
+Thumbs.db
+.vscode/*
+.idea

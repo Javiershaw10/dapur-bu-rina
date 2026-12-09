@@ -1,0 +1,13 @@
+{
+  "name": "dapur-bu-rina",
+  "version": "1.0.0",
+  "description": "Katalog digital Dapur Bu Rina dengan chatbot Dina AI (Gemini API).",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "dev": "npx vercel dev"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
