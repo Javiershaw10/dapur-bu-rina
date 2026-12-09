@@ -3,8 +3,8 @@ import bolu from "@/assets/bolu.jpg.asset.json";
 import cookies from "@/assets/cookies.jpg.asset.json";
 import hampers from "@/assets/hampers.jpg.asset.json";
 
-// Placeholder until the official WhatsApp number is provided.
-export const WHATSAPP_NUMBER = "6280000000000";
+// Official WhatsApp number: 089630140518 (wa.me format: 6289630140518).
+export const WHATSAPP_NUMBER = "6289630140518";
 
 export function waLink(message: string) {
   return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
