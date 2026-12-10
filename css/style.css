@@ -63,7 +63,6 @@ section[id] { scroll-margin-top: var(--navbar-h); }
   padding: 0 16px;
 }
 .container--narrow { max-width: 768px; }
-.container--cta { max-width: 1024px; }
 
 .text-center { text-align: center; }
 .text-brown { color: var(--brown); }
@@ -373,52 +372,29 @@ section[id] { scroll-margin-top: var(--navbar-h); }
 .info-list--icons li::before { content: none; }
 .info-list--icons .icon { margin-top: 3px; }
 
-/* ---------- 10. FAQ (pakai <details> bawaan HTML) ---------- */
-.faq-list {
-  display: flex;
-  flex-direction: column;
-  gap: 12px;
-  margin-top: 40px;
-}
-.faq-item {
-  border-radius: var(--radius);
-  background: var(--white);
-  padding: 0 20px;
-}
-.faq-item summary {
-  display: flex;
-  align-items: center;
-  justify-content: space-between;
-  gap: 16px;
-  min-height: 56px;
-  padding: 16px 0;
-  font-weight: 600;
-  cursor: pointer;
-  list-style: none;            /* sembunyikan segitiga bawaan */
-}
+/* ---------- 10. FAQ accordion & footer ---------- */
+.faq-list { display: flex; flex-direction: column; gap: 10px; margin-top: 28px; }
+.faq-item { padding: 0 20px; border-radius: var(--radius); background: var(--white); box-shadow: var(--shadow-xs); }
+.faq-item summary { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 60px; padding: 14px 0; font-weight: 600; cursor: pointer; list-style: none; }
 .faq-item summary::-webkit-details-marker { display: none; }
-.faq-item summary .icon { transition: transform 0.2s; }
-.faq-item[open] summary .icon { transform: rotate(180deg); }
-.faq-item__answer { padding-bottom: 16px; color: var(--text-muted); }
-
-/* ---------- 11. CTA & footer ---------- */
-.cta {
-  padding: 48px 24px;
-  border-radius: var(--radius-xl);
-  background: var(--brown);
-  color: var(--white);
-  text-align: center;
-}
-.cta__title { font-size: 1.875rem; font-weight: 800; line-height: 1.2; letter-spacing: -0.02em; }
-.cta__desc { max-width: 32rem; margin: 12px auto 28px; opacity: 0.85; }
-
+.faq-item__chevron { flex: 0 0 auto; color: var(--brown); font-size: 1.3rem; line-height: 1; transition: transform 0.2s; }
+.faq-item[open] .faq-item__chevron { transform: rotate(180deg); }
+.faq-item__answer { padding: 0 0 18px; color: var(--text-muted); font-size: 0.9rem; }
+.section--faq { padding: 52px 0; }
 .footer {
-  padding: 32px 16px 96px;    /* ruang bawah agar tidak tertutup tombol chat */
-  border-top: 1px solid var(--border);
-  text-align: center;
-  font-size: 0.875rem;
-  color: var(--text-muted);
+  padding: 44px 0 96px;    /* ruang bawah agar tidak tertutup tombol chat */
+  border-top: 1px solid rgba(255, 247, 236, 0.18);
+  background: var(--brown-dark);
+  color: var(--cream);
 }
+.footer__main { display: grid; gap: 32px; }
+.footer__brand-link { display: inline-flex; }
+.footer__desc { max-width: 25rem; margin-top: 12px; color: var(--cream-dark); font-size: 0.875rem; }
+.footer__heading { margin-bottom: 12px; color: var(--white); font-size: 0.95rem; font-weight: 700; }
+.footer__link { display: block; width: fit-content; margin-top: 8px; color: var(--pink); font-size: 0.9rem; font-weight: 600; text-decoration: underline; text-underline-offset: 3px; }
+.footer__link--muted { color: var(--cream-dark); font-weight: 400; text-decoration: none; }
+.footer__hours-time { font-size: 1.15rem; font-weight: 700; color: var(--pink); }
+.footer__bottom { margin-top: 32px; padding-top: 20px; border-top: 1px solid rgba(255, 247, 236, 0.18); color: var(--cream-dark); font-size: 0.8rem; }
 
 /* ---------- 12. Popup detail produk (<dialog>) ---------- */
 .modal {
@@ -655,10 +631,7 @@ section[id] { scroll-margin-top: var(--navbar-h); }
   .container { padding: 0 24px; }
 
   .hero__title { font-size: 3rem; }
-  .section__title,
-  .cta__title { font-size: 2.25rem; }
-  .cta { padding: 48px 48px; }
-
+  .section__title { font-size: 2.25rem; }
   .product-grid { grid-template-columns: repeat(2, 1fr); }
 
   /* Panel chat tidak lagi selebar layar */
@@ -675,7 +648,9 @@ section[id] { scroll-margin-top: var(--navbar-h); }
 
   .hero { padding-top: 80px; padding-bottom: 80px; }
   .section { padding: 96px 0; }
+  .section--faq { padding: 76px 0; }
   .info-grid { grid-template-columns: repeat(3, 1fr); }
+  .footer__main { grid-template-columns: 1.3fr 0.8fr 1fr; gap: 48px; }
 }
 
 /* ---------- Desktop (≥ 1024px) ---------- */

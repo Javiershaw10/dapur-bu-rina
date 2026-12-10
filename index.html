@@ -151,29 +151,49 @@
     </section>
 
     <!-- ============ FAQ ============ -->
-    <section id="faq" class="section section--muted">
+    <section id="faq" class="section section--muted section--faq">
       <div class="container container--narrow">
         <p class="eyebrow text-center">FAQ</p>
-        <h2 class="section__title text-center">Pertanyaan yang sering ditanya</h2>
-        <!-- Daftar FAQ diisi otomatis oleh js/script.js dari data di js/config.js -->
-        <div class="faq-list" id="faqList"></div>
-      </div>
-    </section>
-
-    <!-- ============ CTA ============ -->
-    <section class="section">
-      <div class="container container--cta">
-        <div class="cta">
-          <h2 class="cta__title">Siap pesan kue untuk momen spesialmu?</h2>
-          <p class="cta__desc">Hubungi admin untuk konfirmasi stok dan pemesanan.</p>
-          <a class="btn btn--wa" data-wa="general" target="_blank" rel="noopener">Chat Admin di WhatsApp</a>
+        <h2 class="section__title text-center">Pertanyaan yang sering ditanyakan</h2>
+        <div class="faq-list">
+          <details class="faq-item"><summary>Apakah pelanggan bisa menentukan desain birthday cake sendiri?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Bisa. Birthday cake custom dibuat sesuai tema atau desain yang disampaikan saat memesan.</p></details>
+          <details class="faq-item"><summary>Apakah pelanggan bisa memilih tulisan pada birthday cake?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Bisa. Tuliskan ucapan yang diinginkan pada detail pesanan dan pastikan ejaan nama sudah benar.</p></details>
+          <details class="faq-item"><summary>Apakah tersedia pilihan ukuran dan rasa kue?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Kamu bisa menyampaikan ukuran dan rasa yang diinginkan saat memesan.</p></details>
+          <details class="faq-item"><summary>Informasi apa saja yang perlu disiapkan saat memesan?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Untuk cake custom, siapkan tema atau desain, tulisan, ukuran, rasa, dan tanggal yang diinginkan. Sebutkan juga produk serta pilihan pengambilan atau pengiriman.</p></details>
+          <details class="faq-item"><summary>Apakah pelanggan bisa mengubah detail pesanan setelah melakukan pemesanan?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Koreksi bisa disampaikan setelah memesan, tetapi perubahan yang dikirim belakangan dapat terlewat. Sampaikan koreksi secepatnya dan pastikan detail akhirnya sudah benar sebelum pesanan dibuat.</p></details>
+          <details class="faq-item"><summary>Apakah pelanggan bisa menentukan waktu pengambilan pesanan?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Kamu bisa mencantumkan waktu pengambilan yang diinginkan.</p></details>
+          <details class="faq-item"><summary>Bisakah bolu atau kue kering dipesan untuk tanggal tertentu?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Bisa mencantumkan tanggal yang diinginkan.</p></details>
+          <details class="faq-item"><summary>Apakah stok selalu tersedia?<span class="faq-item__chevron" aria-hidden="true">⌄</span></summary><p class="faq-item__answer">Ketersediaan produk perlu dikonfirmasi melalui WhatsApp.</p></details>
         </div>
       </div>
     </section>
+
   </main>
 
   <footer class="footer">
-    © <span id="year"></span> Dapur Bu Rina · Kue rumahan dengan cinta
+    <div class="container">
+      <div class="footer__main">
+        <div class="footer__brand">
+          <a href="#" class="brand footer__brand-link">
+            <span class="brand__logo" aria-hidden="true">
+              <svg class="icon" viewBox="0 0 24 24"><path d="M20 21v-8a2 2 0 0 0-2-2H6a2 2 0 0 0-2 2v8"/><path d="M4 16s.5-1 2-1 2.5 2 4 2 2.5-2 4-2 2.5 2 4 2 2-1 2-1"/><path d="M2 21h20"/><path d="M7 8v3M12 8v3M17 8v3M7 4h.01M12 4h.01M17 4h.01"/></svg>
+            </span>
+            <span class="brand__name">Dapur Bu Rina</span>
+          </a>
+          <p class="footer__desc">Birthday cake custom, bolu, cookies, dan hampers untuk menemani momen spesial.</p>
+        </div>
+        <div class="footer__contact">
+          <h2 class="footer__heading">Hubungi Kami</h2>
+          <a class="footer__link" data-wa="general" target="_blank" rel="noopener">WhatsApp Admin</a>
+        </div>
+        <div class="footer__hours">
+          <h2 class="footer__heading">Jam Respons Admin</h2>
+          <p class="footer__hours-time">08.00–21.00 WIB</p>
+          <p class="footer__desc">Di luar jam respons, kamu tetap bisa melihat katalog dan bertanya kepada Dina AI.</p>
+        </div>
+      </div>
+      <div class="footer__bottom">© <span id="year"></span> Dapur Bu Rina. Hak cipta dilindungi.</div>
+    </div>
   </footer>
 
   <!-- ============ POPUP DETAIL PRODUK ============ -->

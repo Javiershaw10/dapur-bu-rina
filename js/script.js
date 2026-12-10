@@ -3,9 +3,8 @@
    1. Fungsi bantu (link WhatsApp, ikon, placeholder foto)
    2. Menu HP
    3. Katalog produk + popup detail
-   4. FAQ
-   5. Tombol WhatsApp umum & tahun di footer
-   Data diambil dari js/config.js (CONFIG, PRODUCTS, FAQS).
+   4. Tombol WhatsApp umum & tahun di footer
+   Data diambil dari js/config.js (CONFIG, PRODUCTS).
    ========================================================= */
 
 /* ---------- 1. Fungsi bantu ---------- */
@@ -138,34 +137,7 @@ modal.addEventListener("click", function (event) {
 
 setupImageFallback(modalImage);
 
-/* ---------- 4. FAQ ---------- */
-const CHEVRON_ICON =
-  '<svg class="icon" viewBox="0 0 24 24" aria-hidden="true"><path d="m6 9 6 6 6-6"/></svg>';
-
-function renderFaqs() {
-  const faqList = document.getElementById("faqList");
-
-  faqList.innerHTML = FAQS.map(function (f) {
-    return `
-      <details class="faq-item">
-        <summary>${f.q} ${CHEVRON_ICON}</summary>
-        <p class="faq-item__answer">${f.a}</p>
-      </details>`;
-  }).join("");
-
-  // Hanya satu jawaban terbuka dalam satu waktu (seperti desain Lovable)
-  const items = faqList.querySelectorAll("details");
-  items.forEach(function (item) {
-    item.addEventListener("toggle", function () {
-      if (!item.open) return;
-      items.forEach(function (other) {
-        if (other !== item) other.open = false;
-      });
-    });
-  });
-}
-
-/* ---------- 5. Tombol WhatsApp umum & footer ---------- */
+/* ---------- 4. Tombol WhatsApp umum & tahun di footer ---------- */
 function setupGeneralWaButtons() {
   document.querySelectorAll('[data-wa="general"]').forEach(function (button) {
     button.href = waLink(CONFIG.GENERAL_MESSAGE);
@@ -179,7 +151,6 @@ if (CONFIG.WHATSAPP_NUMBER.includes("X")) {
 
 /* ---------- Jalankan semua ---------- */
 renderProducts();
-renderFaqs();
 setupGeneralWaButtons();
 document.querySelectorAll(".hero img").forEach(setupImageFallback);
 document.getElementById("year").textContent = new Date().getFullYear();
